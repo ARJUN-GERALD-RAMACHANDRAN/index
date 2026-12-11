@@ -1,11 +1,9 @@
-# Document Index
+# Case Document Index
 
-A small GitHub Pages site linking to PDF documents hosted at `docs.ramachandran.xyz`.
+A public GitHub Pages index linking to case-related PDF documents hosted at `docs.ramachandran.xyz`. The PDFs are not copied into this repository.
 
-## Publishing
+## Search engine setup
 
-In the repository settings, enable GitHub Pages from the `main` branch and `/` (root). The site URL is expected to be:
+GitHub Pages publishes from the `main` branch at the repository root. The canonical site URL is `https://index.ramachandran.xyz/`; `sitemap.xml` lists that page, and the page has crawlable links to the PDFs.
 
-`https://arjun-gerald-ramachandran.github.io/index/`
-
-The sitemap lists this index page; the page itself contains crawlable links to the PDFs. Search engines may choose whether to index the linked documents. Submit the sitemap URL in Google Search Console and Bing Webmaster Tools after Pages is live.
+After the custom domain is reachable over HTTPS, submit `https://index.ramachandran.xyz/sitemap.xml` in Google Search Console and Bing Webmaster Tools. For direct indexing status of the PDFs, use URL Inspection for each PDF under the verified `docs.ramachandran.xyz` property. Search engines may choose whether or when to index any URL.

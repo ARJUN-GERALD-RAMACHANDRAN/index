@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://arjun-gerald-ramachandran.github.io/index/sitemap.xml
+Sitemap: https://index.ramachandran.xyz/sitemap.xml
