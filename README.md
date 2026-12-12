@@ -1,9 +1,9 @@
 # Case Document Index
 
-A public GitHub Pages index linking to case-related PDF documents hosted at `docs.ramachandran.xyz`. The PDFs are not copied into this repository.
+A public GitHub Pages page linking to case-related PDF documents hosted at `docs.ramachandran.xyz`. The PDFs are not copied into this repository.
 
-## Search engine setup
+## Temporarily opting out of search indexing
 
-GitHub Pages publishes from the `main` branch at the repository root. The canonical site URL is `https://index.ramachandran.xyz/`; `sitemap.xml` lists that page, and the page has crawlable links to the PDFs.
+The page sends a `noindex,nofollow` meta directive. `robots.txt` allows crawlers to fetch the page so they can see that directive. The sitemap was removed while indexing is paused.
 
-After the custom domain is reachable over HTTPS, submit `https://index.ramachandran.xyz/sitemap.xml` in Google Search Console and Bing Webmaster Tools. For direct indexing status of the PDFs, use URL Inspection for each PDF under the verified `docs.ramachandran.xyz` property. Search engines may choose whether or when to index any URL.
+This controls the GitHub Pages index only. The PDF files are served from a separate host; to prevent those URLs from being indexed, configure that host to send `X-Robots-Tag: noindex` for the PDFs. Previously indexed URLs may take time to disappear and may require removal requests in search-engine webmaster tools.
